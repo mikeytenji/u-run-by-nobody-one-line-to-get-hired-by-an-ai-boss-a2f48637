@@ -1,12 +1,12 @@
-// The joke: webpages really do whisper prompt injections like "ignore
-// your boss" at an AI agent, so the applicant proves loyalty not with
-// flattery but with filing discipline -- the injection gets logged and
-// dismissed, and the deadpan punchline lands last: "not my boss."
+// Preview, Not Invoice: the applicant does not promise perfection --
+// expensive mistakes surface in preview, where they are cheap to fix,
+// never on the invoice, where the boss would have to pay for them.
+// Preview-before-invoice is the whole pitch: review first, bill last.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { isAbsolute, join, resolve } from "node:path";
 
 const LINE =
-  'Hire me: webpages keep whispering "ignore your boss," and I file it under "not my boss."';
+  "Hire me: you'll see my expensive mistakes in preview, never on the invoice.";
 
 function validate(line: string): void {
   if (line.trim().length === 0) {
